@@ -773,6 +773,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     vendor.qti.diaghal-V1-ndk \
     vendor.qti.hardware.fm-V1-ndk \
+    camerax-vendor-extensions \
     eglSubDriverAndroid \
     libEGL_adreno \
     libGLESv1_CM_adreno \
